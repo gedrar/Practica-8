@@ -1,8 +1,8 @@
 #include <Arduino.h>
 
 // Definim els pins per a la UART2
-#define RX2_PIN 16
-#define TX2_PIN 17
+#define RX2_PIN 4
+#define TX2_PIN 5
 
 void setup() {
   // Inicialitzem la UART0 (El Monitor Sèrie / Terminal a 115200 bauds)
